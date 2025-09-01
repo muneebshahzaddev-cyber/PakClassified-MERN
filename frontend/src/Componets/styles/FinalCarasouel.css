@@ -1,0 +1,10 @@
+.font-carsouel {
+    font-size: 2rem;
+}
+
+.img-height {
+    height: 75vh !important;
+    width: 100%;
+    object-fit:fill;
+    opacity: 1.1;
+}

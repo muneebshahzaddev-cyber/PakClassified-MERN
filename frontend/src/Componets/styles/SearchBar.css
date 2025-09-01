@@ -1,0 +1,28 @@
+.input-height {
+    height: 2.9rem !important;
+   
+}
+
+
+
+.btn-widht {
+    width: 60%;
+    height: 2.8rem !important;
+
+    /* white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden; */
+
+
+}
+
+.center-input{
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-around !important;
+    align-items: center !important;
+     /* gap: 2rem; */
+     /* padding-left: 5rem; */
+}
+
+
